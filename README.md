@@ -9,6 +9,20 @@
   Built for Indian central &amp; state government exam aspirants (SSC CGL, CHSL, Stenographer, State Clerk &amp; DEST).
 </p>
 
+<p align="center">
+  <a href="https://github.com/Rup999/Typing-Tester/releases/latest">
+    <strong>⬇️ Download Latest App (Android APK &amp; Windows EXE)</strong>
+  </a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://rup999.github.io/Typing-Tester/www/">
+    <strong>🌐 Open Web App</strong>
+  </a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/Rup999/Typing-Tester">
+    <strong>💻 View Source Code on GitHub</strong>
+  </a>
+</p>
+
 ---
 
 ## Android Screenshots
@@ -71,20 +85,6 @@ In Android Studio:
 1. Wait for Gradle Sync to finish (use Gradle JDK 17 if prompted).
 2. Set the launcher icon via `app → res → New → Image Asset` using `www/icon-512.png`.
 3. Build via **Build → Generate App Bundles or APKs → Generate APKs** (or **Generate Signed App Bundle** for Google Play).
-
-<p align="center">
-  <a href="https://github.com/Rup999/Typing-Tester/releases/latest">
-    <strong>⬇️ Download Latest App (Android APK &amp; Windows EXE)</strong>
-  </a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://rup999.github.io/Typing-Tester/www/">
-    <strong>🌐 Open Web App</strong>
-  </a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/Rup999/Typing-Tester">
-    <strong>💻 View Source Code on GitHub</strong>
-  </a>
-</p>
 
 
 ## Contributing
