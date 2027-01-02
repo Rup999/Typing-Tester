@@ -70,6 +70,7 @@
 - `www/icon-192.png` & `www/icon-512.png` — App icons.
 - `capacitor.config.json` & `package.json` — Capacitor Android build configuration.
 - `privacy-policy.html` — Ready-to-host Privacy Policy page for Google Play Store.
+All files are under Android App Building Items Folder of this repo.
 
 ## Build the Offline Android App (APK / AAB)
 Prerequisites: [Node.js (LTS)](https://nodejs.org) and [Android Studio](https://developer.android.com/studio).
