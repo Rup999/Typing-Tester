@@ -80,6 +80,41 @@ npx cap add android
 npx cap sync
 npx cap open android
 ```
+## Build the Windows Desktop App (EXE / Setup.exe)
+All Windows source files are inside the `windows/` folder (`typing_app.py`, `passages.json`, `typing_tester.ico`, `typing_tester.manifest`, `Typing_Tester_Installer.iss`, `build_setup_exe.bat`, and `requirements.txt`).
+
+Prerequisites: [Python 3.10+](https://www.python.org/downloads/) (check **"Add python.exe to PATH"** during setup) and [Inno Setup 6](https://jrsoftware.org/isdl.php) (optional, for building `Typing_Tester_Setup.exe`).
+
+```bash
+git clone [https://github.com/Rup999/Typing-Tester.git](https://github.com/Rup999/Typing-Tester.git)
+cd Typing-Tester/windows
+python -m pip install -r requirements.txt
+```
+
+### Run Directly from Source
+```bash
+python typing_app.py
+```
+
+### Build Standalone `.exe` & `Setup.exe` from Scratch
+
+**Option A — One-Click Build (Recommended):**
+1. Open the `windows` folder and double-click `build_setup_exe.bat` (or run `build_setup_exe.bat` in Command Prompt).
+2. Your standalone app will be created at `windows/dist/Typing_Tester.exe` and the setup installer at `windows/installer_output/Typing_Tester_Setup.exe`.
+
+**Option B — Manual Build Commands:**
+```cmd
+python -m PyInstaller --noconfirm --onefile --windowed ^
+  --icon="typing_tester.ico" ^
+  --manifest="typing_tester.manifest" ^
+  --add-data "passages.json;." ^
+  --add-data "typing_tester.ico;." ^
+  --name "Typing_Tester" ^
+  typing_app.py
+```
+1. Find the compiled app at `windows/dist/Typing_Tester.exe`.
+2. To create the setup wizard, open `windows/Typing_Tester_Installer.iss` in **Inno Setup Compiler** and press `Ctrl + F9` — the installer will be generated at `windows/installer_output/Typing_Tester_Setup.exe`.
+
 
 In Android Studio:
 1. Wait for Gradle Sync to finish (use Gradle JDK 17 if prompted).
