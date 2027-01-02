@@ -1,6 +1,45 @@
-# Typing Tester
+<p align="center">
+  <img src="icon.png" alt="Typing Tester App Icon" width="140" />
+</p>
 
-A **100% offline**, Material 3 Expressive typing practice app built for Indian central and state government exam aspirants (SSC CGL, CHSL, Stenographer, State Clerk, and DEST).
+<h1 align="center">Typing Tester</h1>
+
+<p align="center">
+  <strong>A 100% offline, Material 3 Expressive typing practice app for Windows and Android</strong><br />
+  Built for Indian central &amp; state government exam aspirants (SSC CGL, CHSL, Stenographer, State Clerk &amp; DEST).
+</p>
+
+---
+
+## Android Screenshots
+
+<p align="center">
+  <img src="SS.jpg" alt="Android Screenshot 1" width="220" />
+  <img src="SS(1).jpg" alt="Android Screenshot 2" width="220" />
+  <img src="SS(2).jpg" alt="Android Screenshot 3" width="220" />
+</p>
+<p align="center">
+  <img src="SS(3).jpg" alt="Android Screenshot 4" width="220" />
+  <img src="SS(4).jpg" alt="Android Screenshot 5" width="220" />
+  <img src="SS(5).jpg" alt="Android Screenshot 6" width="220" />
+</p>
+
+## Windows Screenshots
+
+<p align="center">
+  <img src="SSW.png" alt="Windows Screenshot 1" width="420" />
+  <img src="SSW(1).png" alt="Windows Screenshot 2" width="420" />
+</p>
+<p align="center">
+  <img src="SSW(2).png" alt="Windows Screenshot 3" width="420" />
+  <img src="SSW(3).png" alt="Windows Screenshot 4" width="420" />
+</p>
+<p align="center">
+  <img src="SSW(4).png" alt="Windows Screenshot 5" width="420" />
+  <img src="SSW(5).png" alt="Windows Screenshot 6" width="420" />
+</p>
+
+---
 
 ## Features
 - **285 Built-in Passages:** 95 Easy, 95 Moderate, and 95 Hard passages (35 short drills + 60 multi-paragraph passages per difficulty).
