@@ -1,0 +1,17 @@
+{
+  "name": "typing-tester",
+  "version": "1.0.0",
+  "description": "Typing Tester \u2014 100% Offline Standalone Android & Web Typing Practice App for SSC & Govt Exams",
+  "scripts": {
+    "sync": "npx cap sync",
+    "android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/app": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
