@@ -80,6 +80,13 @@ npx cap add android
 npx cap sync
 npx cap open android
 ```
+
+In Android Studio:
+1. Wait for Gradle Sync to finish (use Gradle JDK 17 if prompted).
+2. Set the launcher icon via `app → res → New → Image Asset` using `www/icon-512.png`.
+3. Build via **Build → Generate App Bundles or APKs → Generate APKs** (or **Generate Signed App Bundle** for Google Play).
+
+
 ## Build the Windows Desktop App (EXE / Setup.exe)
 All Windows source files are inside the `windows/` folder (`typing_app.py`, `passages.json`, `typing_tester.ico`, `typing_tester.manifest`, `Typing_Tester_Installer.iss`, `build_setup_exe.bat`, and `requirements.txt`).
 
@@ -115,11 +122,6 @@ python -m PyInstaller --noconfirm --onefile --windowed ^
 1. Find the compiled app at `windows/dist/Typing_Tester.exe`.
 2. To create the setup wizard, open `windows/Typing_Tester_Installer.iss` in **Inno Setup Compiler** and press `Ctrl + F9` — the installer will be generated at `windows/installer_output/Typing_Tester_Setup.exe`.
 
-
-In Android Studio:
-1. Wait for Gradle Sync to finish (use Gradle JDK 17 if prompted).
-2. Set the launcher icon via `app → res → New → Image Asset` using `www/icon-512.png`.
-3. Build via **Build → Generate App Bundles or APKs → Generate APKs** (or **Generate Signed App Bundle** for Google Play).
 
 
 ## Contributing
