@@ -72,6 +72,21 @@ In Android Studio:
 2. Set the launcher icon via `app → res → New → Image Asset` using `www/icon-512.png`.
 3. Build via **Build → Generate App Bundles or APKs → Generate APKs** (or **Generate Signed App Bundle** for Google Play).
 
+<p align="center">
+  <a href="https://github.com/Rup999/Typing-Tester/releases/latest">
+    <strong>⬇️ Download Latest App (Android APK &amp; Windows EXE)</strong>
+  </a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://rup999.github.io/Typing-Tester/www/">
+    <strong>🌐 Open Web App</strong>
+  </a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/Rup999/Typing-Tester">
+    <strong>💻 View Source Code on GitHub</strong>
+  </a>
+</p>
+
+
 ## Contributing
 Contributions, bug reports, and new practice passages are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 
