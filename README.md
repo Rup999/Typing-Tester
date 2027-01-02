@@ -64,17 +64,32 @@
 - **Material 3 Expressive UI:** Light / Dark / System themes, global App Text Size, independent Typing Font Size, adaptive portrait & landscape layouts for mobile and tablet, and native Android back gesture support.
 - **100% Offline & Private:** Zero external CDNs; test history and imported passages are stored locally on your device (`localStorage`) with CSV export.
 
-## Project Structure
-- `www/index.html` — Complete self-contained offline app (HTML, inline Material 3 CSS, passages, and JS).
-- `www/manifest.json` — Web/PWA manifest.
-- `www/icon-192.png` & `www/icon-512.png` — App icons.
-- `capacitor.config.json` & `package.json` — Capacitor Android build configuration.
-- `privacy-policy.html` — Ready-to-host Privacy Policy page for Google Play Store.
 
-All files are under Android App Building Items Folder of this repo.
+## How to Build the Offline Android APK From Source
 
-## Build the Offline Android App (APK / AAB)
-Prerequisites: [Node.js (LTS)](https://nodejs.org) and [Android Studio](https://developer.android.com/studio).
+All Android build files are already extracted inside the **`Android  App Building Items`** folder of this repository:
+
+- `Android  App Building Items/capacitor.config.json` — Capacitor app configuration
+- `Android  App Building Items/package.json` — Capacitor 6 dependencies (including `@capacitor/app`)
+- `Android  App Building Items/privacy-policy.html` — Offline privacy policy page
+- `Android  App Building Items/www/index.html` — Complete self-contained offline app (HTML, inline Material 3 CSS, 285 passages, and JS)
+- `Android  App Building Items/www/manifest.json` — Web/PWA manifest
+- `Android  App Building Items/www/icon-192.png` & `Android  App Building Items/www/icon-512.png` — App icons
+
+### Prerequisites
+1. Install **[Node.js (LTS)](https://nodejs.org)** (keep all default installer options).
+2. Install **[Android Studio](https://developer.android.com/studio)** and complete its first-time **Standard** setup wizard so the Android SDK is downloaded.
+
+### Step 1: Download the Repository & Open the Android Folder
+Clone this repository (or click **Code → Download ZIP** and extract it), then open a terminal inside the **`Android  App Building Items`** folder:
+
+```bash
+git clone [https://github.com/Rup999/Typing-Tester.git](https://github.com/Rup999/Typing-Tester.git)
+cd "Typing-Tester/Android  App Building Items"
+```
+
+### Step 2: Install Dependencies & Create the Android Project
+Run these commands inside the **`Android  App Building Items`** folder:
 
 ```bash
 npm install
@@ -83,10 +98,22 @@ npx cap sync
 npx cap open android
 ```
 
-In Android Studio:
-1. Wait for Gradle Sync to finish (use Gradle JDK 17 if prompted).
-2. Set the launcher icon via `app → res → New → Image Asset` using `www/icon-512.png`.
-3. Build via **Build → Generate App Bundles or APKs → Generate APKs** (or **Generate Signed App Bundle** for Google Play).
+### Step 3: Wait for Gradle Sync (Use JDK 17 if Prompted)
+1. Wait 2–5 minutes for Android Studio's bottom **Gradle Sync** progress bar to finish.
+2. If you see an **"Incompatible Gradle JVM version"** error, click **`Change Gradle JDK configuration`**, open the **Gradle JDK** dropdown → **`Download JDK...`**, select **Version 17**, click **Download → OK**, and re-sync.
+
+### Step 4: Set the Custom App Icon
+1. In Android Studio's left sidebar (**Android** view), expand **`app`** and right-click **`res`** → **New → Image Asset**.
+2. Set **Icon Type** to **Launcher Icons (Adaptive and Legacy)**.
+3. Next to **Path**, select **`Android  App Building Items/www/icon-512.png`**, adjust the **Resize** slider if needed, and click **Next → Finish**.
+
+### Step 5: Generate the `.apk` File
+1. In the top menu bar, click **Build → Generate App Bundles or APKs → Generate APKs** *(or **Build → Build Bundle(s) / APK(s) → Build APK(s)** in older Android Studio versions)*.
+2. Wait 1–2 minutes until the bottom-right notification confirms the APK is generated, then click **`locate`** to find **`app-debug.apk`** (located at `Android  App Building Items/android/app/build/outputs/apk/debug/app-debug.apk`).
+3. Transfer `app-debug.apk` to your Android phone or tablet, allow **Install unknown apps** if prompted, and tap **Install**.
+
+*(For Google Play Store releases, use **Build → Generate Signed App Bundle or APK → Android App Bundle** to create a signed `app-release.aab`.)*
+
 
 
 ## Build the Windows Desktop App (EXE / Setup.exe)
