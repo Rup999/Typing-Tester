@@ -1,0 +1,6 @@
+- Initial open-source offline release of Typing Tester
+- 285 built-in passages across Easy, Moderate, and Hard categories
+- Custom timer (hours & minutes) and Lock Backspace exam mode
+- Offline .txt, .docx, and standard .pdf custom passage import
+- USB/Bluetooth physical keyboard detection and Android back gesture support
+- Material 3 Expressive Light/Dark/System themes and adjustable text sizes

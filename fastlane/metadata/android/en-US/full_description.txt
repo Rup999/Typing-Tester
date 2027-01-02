@@ -1,0 +1,11 @@
+Typing Tester is a 100% offline, privacy-friendly Material 3 Expressive typing practice app built for Indian central and state government exam aspirants (SSC CGL, CHSL, Stenographer, State Clerk, and DEST) as well as everyday speed-typing practice.
+
+Key Features:
+- 285 Built-in Passages: 95 Easy, 95 Moderate, and 95 Hard passages (35 short drills + 60 multi-paragraph passages per difficulty).
+- Guided 4-Step Flow: Choose Difficulty -> Select Passage -> Configure Timer -> Start Typing (timer starts automatically when you press your first alphabet key).
+- Custom Timer & Exam Mode: Quick presets (No Limit, 1m, 5m, 10m, 15m DEST), custom Hours/Minutes timer, and Lock Backspace toggle for strict exam training.
+- Custom Passage Import: Import your own .txt, .docx, or standard text-based .pdf files completely offline, or paste custom text directly.
+- Physical Keyboard Detection: Automatically detects USB OTG or Bluetooth keyboards and suppresses the virtual keyboard while showing a quick toggle icon at the bottom.
+- Test History & Weak Keys: Track WPM (SSC 5-keystroke standard), Accuracy %, mistyped keys/symbols, and export results as CSV.
+- Material 3 Expressive Design: Light, Dark, and System themes, global App Text Size, independent Typing Font Size, and adaptive portrait/landscape layouts for phones and tablets.
+- 100% Offline & Private: No ads, no trackers, no internet connection required. All history and custom passages stay strictly on your device.
