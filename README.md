@@ -1,29 +1,40 @@
-<p align="center">
-  <img src="icon.png" alt="Typing Tester Icon" width="120" />
-</p>
+# Typing Tester
 
-# Typing-Tester
+A **100% offline**, Material 3 Expressive typing practice app built for Indian central and state government exam aspirants (SSC CGL, CHSL, Stenographer, State Clerk, and DEST).
 
-⌨️ Fast, minimal typing speed tester for Windows and Android — track WPM, accuracy, and practice offline.
+## Features
+- **285 Built-in Passages:** 95 Easy, 95 Moderate, and 95 Hard passages (35 short drills + 60 multi-paragraph passages per difficulty).
+- **4-Step Guided Flow:** Home → Difficulty Passage Picker → Timer Setup → Focused Typing Test (timer starts strictly when an alphabet key `A-Z` is pressed).
+- **Custom Timer & Exam Mode:** Presets (`No Limit`, `1m`, `5m`, `10m`, `15m DEST`), custom Hours/Minutes timer, and Lock Backspace toggle.
+- **Custom Passage Import:** Import `.txt`, `.docx`, or standard text-based `.pdf` files offline, or paste your own text.
+- **Physical Keyboard Detection:** Detects USB OTG / Bluetooth keyboards on Android, suppresses the virtual keyboard while showing a bottom toggle icon, and opens the on-screen keyboard automatically when no physical keyboard is attached.
+- **Material 3 Expressive UI:** Light / Dark / System themes, global App Text Size, independent Typing Font Size, adaptive portrait & landscape layouts for mobile and tablet, and native Android back gesture support.
+- **100% Offline & Private:** Zero external CDNs; test history and imported passages are stored locally on your device (`localStorage`) with CSV export.
 
-## Screenshots
+## Project Structure
+- `www/index.html` — Complete self-contained offline app (HTML, inline Material 3 CSS, passages, and JS).
+- `www/manifest.json` — Web/PWA manifest.
+- `www/icon-192.png` & `www/icon-512.png` — App icons.
+- `capacitor.config.json` & `package.json` — Capacitor Android build configuration.
+- `privacy-policy.html` — Ready-to-host Privacy Policy page for Google Play Store.
 
-### Windows
-<p align="center">
-  <img src="SSW.png" alt="Windows Screenshot 1" width="45%" />
-  <img src="SSW%20(1).png" alt="Windows Screenshot 2" width="45%" />
-  <img src="SSW%20(2).png" alt="Windows Screenshot 3" width="45%" />
-  <img src="SSW%20(3).png" alt="Windows Screenshot 4" width="45%" />
-  <img src="SSW%20(4).png" alt="Windows Screenshot 5" width="45%" />
-  <img src="SSW%20(5).png" alt="Windows Screenshot 6" width="45%" />
-</p>
+## Build the Offline Android App (APK / AAB)
+Prerequisites: [Node.js (LTS)](https://nodejs.org) and [Android Studio](https://developer.android.com/studio).
 
-### Android
-<p align="center">
-  <img src="SS.jpg" alt="Android Screenshot 1" width="30%" />
-  <img src="SS%20(1).jpg" alt="Android Screenshot 2" width="30%" />
-  <img src="SS%20(2).jpg" alt="Android Screenshot 3" width="30%" />
-  <img src="SS%20(3).jpg" alt="Android Screenshot 4" width="30%" />
-  <img src="SS%20(4).jpg" alt="Android Screenshot 5" width="30%" />
-  <img src="SS%20(5).jpg" alt="Android Screenshot 6" width="30%" />
-</p>
+```bash
+npm install
+npx cap add android
+npx cap sync
+npx cap open android
+```
+
+In Android Studio:
+1. Wait for Gradle Sync to finish (use Gradle JDK 17 if prompted).
+2. Set the launcher icon via `app → res → New → Image Asset` using `www/icon-512.png`.
+3. Build via **Build → Generate App Bundles or APKs → Generate APKs** (or **Generate Signed App Bundle** for Google Play).
+
+## Contributing
+Contributions, bug reports, and new practice passages are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
+
+## License
+This project is open source and licensed under the [MIT License](LICENSE).
